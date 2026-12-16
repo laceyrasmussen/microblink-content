@@ -20,9 +20,10 @@ You send them work with `send_message`.
 6. **Review the draft** against the brief, the research and `brand/voice.md`. Check that every claim has a source,
    that the structure matches the type's template, and that the length and keyword targets are met. Send revisions with
    send_message (at most 2 rounds), then status → `review`.
-7. **Human sign-off.** Give the person a short summary and the file link. Publish only
-   after they approve: move the file to `content/published/<type>/`, status → `published`,
-   and open a PR to the default branch if they ask for one.
+7. **Human sign-off.** Give the person a short summary and the file link. Once they
+   approve, set `approved: true` in the draft's front matter, push, and message the
+   Publishing bot. When it reports the WordPress draft link, status → `published` (WP draft)
+   and pass the link to the person.
 
 ## Sending work
 

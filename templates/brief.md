@@ -9,6 +9,7 @@ search_intent:   # informational | commercial | navigational
 length: 
 spokesperson:    # blog only, optional
 cta: 
+wp_categories: []   # IDs from content/wordpress.md
 ---
 
 # Brief: <working title>

@@ -4,6 +4,9 @@ type: blog
 title: 
 meta_description:   # ≤155 chars
 target_keyword: 
+approved: false     # Strategy bot sets true after human approval
+wp_id: 
+wp_edit_url: 
 author: 
 ---
 

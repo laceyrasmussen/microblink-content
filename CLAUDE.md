@@ -11,6 +11,7 @@ the matching file in `agents/` before doing anything else.
 | Listicle writer | `agents/writer-listicle.md` | `Listicle writer` |
 | Glossary writer | `agents/writer-glossary.md` | `Glossary writer` |
 | Blog writer (thought leadership) | `agents/writer-blog.md` | `Blog writer` |
+| Publishing bot (WordPress) | `agents/publisher.md` | `Publishing bot` |
 
 Each role is a **standing Claude Code cloud session**. It handles many pieces over time,
 and the person can talk to it directly. The bots talk to each other with `send_message`.
@@ -22,14 +23,14 @@ If no role was given, assume you are the **Strategy bot**.
 ## Flow for one piece
 
 ```
-Strategy bot ──brief──▶ Researcher ──research──▶ Strategy bot ──▶ Writer (by type) ──draft──▶ Strategy bot ──▶ human review ──▶ published/
+Strategy bot ──brief──▶ Researcher ──research──▶ Strategy bot ──▶ Writer (by type) ──draft──▶ Strategy bot ──▶ human approval ──▶ Publishing bot ──▶ WordPress draft
 ```
 
 1. **Brief:** the Strategy bot writes `content/briefs/<slug>.md` (from `templates/brief.md`), pushes it, and messages the Researcher.
 2. **Research:** the Researcher pulls, writes `content/research/<slug>.md`, pushes, and messages the Strategy bot back.
 3. **Draft:** the Strategy bot messages the writer for the brief's type. The writer pulls, writes `content/drafts/<type>/<slug>.md`, pushes, and messages back.
 4. **Review:** the Strategy bot checks the draft against the brief and the research, then asks the human to approve.
-5. **Publish:** once the human approves, the draft moves to `content/published/<type>/<slug>.md` and a pull request goes to the default branch.
+5. **Publish:** once the human approves, the Strategy bot sets `approved: true` in the draft and messages the Publishing bot. It uploads the piece to WordPress as a **draft**, moves the file to `content/published/<type>/<slug>.md` with the WordPress ID and edit link, and reports back. A person clicks Publish in WordPress.
 
 ## Shared rules (all roles)
 
