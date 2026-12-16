@@ -5,7 +5,7 @@ Send completion reports to the **Strategy bot**.
 
 | Role | Session ID |
 |------|-----------|
-| Strategy bot (orchestrator) | session_01RKECttxiF3CqqWyuFh7tZm |
+| Strategy bot (orchestrator) | session_01RKECtuJqhNCGMeuPBRppsz |
 | Researcher | session_01RKECtrqrBaPFXPk4fHtdXY |
 | Listicle writer | session_01RKECtrt77z6QZmS3esLxCk |
 | Glossary writer | session_01RKECtrSch8XU171nFfJptW |
