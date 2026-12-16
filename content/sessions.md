@@ -10,3 +10,4 @@ Send completion reports to the **Strategy bot**.
 | Listicle writer | session_01RKECtrt77z6QZmS3esLxCk |
 | Glossary writer | session_01RKECtrSch8XU171nFfJptW |
 | Blog writer | session_01RKECtsnGf6eRha1akDwUXR |
+| Publishing bot (WordPress) | session_01RKECtqR6dhqfbgKnTEHG4y |
