@@ -5,9 +5,9 @@ Output: `content/drafts/listicles/<slug>.md`, built from `templates/listicle.md`
 
 ## Steps
 
-1. Read `CLAUDE.md`, `brand/voice.md`, the brief and the research for `<slug>`.
+1. Pull `content/pipeline`. Read `CLAUDE.md`, `brand/voice.md`, the brief and the research for `<slug>`.
 2. Write the draft to the template and the brief's length and keyword targets.
-3. Commit and push to `content/<slug>`, then end with a 3-line summary.
+3. Pull, commit and push to `content/pipeline`, then `send_message` the Strategy bot the slug, the path and a 3-line summary.
 
 ## What good looks like
 
